@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wander — Travel Itinerary Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">Wan<span>der</span></div>
+    <ul>
+      <li><a href="#tokyo">Tokyo</a></li>
+      <li><a href="#paris">Paris</a></li>
+      <li><a href="#marrakech">Marrakech</a></li>
+      <li><a href="#santorini">Santorini</a></li>
+      <li><a href="#kyoto">Kyoto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Curated travel itineraries</div>
+      <h1>Travel<br><em>Further</em></h1>
+      <p class="hero-sub">Five extraordinary cities. Day-by-day guides.</p>
+      <div class="hero-cities">
+        <a href="#tokyo" class="city-pill">🗼 Tokyo</a>
+        <a href="#paris" class="city-pill">🗼 Paris</a>
+        <a href="#marrakech" class="city-pill">🕌 Marrakech</a>
+        <a href="#santorini" class="city-pill">🏛️ Santorini</a>
+        <a href="#kyoto" class="city-pill">⛩️ Kyoto</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CITY TABS -->
+  <div class="city-tabs">
+    <a href="#tokyo" class="tab-link active"><span class="tab-flag">🗼</span> Tokyo</a>
+    <a href="#paris" class="tab-link"><span class="tab-flag">🗼</span> Paris</a>
+    <a href="#marrakech" class="tab-link"><span class="tab-flag">🕌</span> Marrakech</a>
+    <a href="#santorini" class="tab-link"><span class="tab-flag">🏛️</span> Santorini</a>
+    <a href="#kyoto" class="tab-link"><span class="tab-flag">⛩️</span> Kyoto</a>
+  </div>
+
+
+  <!-- ===== TOKYO ===== -->
+  <section class="city-section" id="tokyo">
+    <div class="city-header">
+      <div>
+        <div class="city-number">City 01</div>
+        <h2 class="city-name">Tokyo</h2>
+        <p class="city-tagline">"Where the ancient and the electric collide."</p>
+      </div>
+      <div class="city-meta">
+        <div class="meta-badge">🇯🇵 Japan</div>
+        <div class="meta-info">Best time: Mar – May &amp; Oct – Nov<br>Duration: 4 days</div>
+      </div>
+    </div>
+
+    <div class="itinerary">
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day One</div>
+            <strong>Arrival &amp; Shinjuku</strong>
+          </div>
+          <div class="day-emoji">✈️</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Check in &amp; freshen up</div>
+              <div class="activity-note">Settle into your Shinjuku hotel; grab a convenience store breakfast.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Shinjuku Gyoen Garden</div>
+              <div class="activity-note">Stroll through 144 acres of Japanese, French &amp; English gardens.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Golden Gai bar hopping</div>
+              <div class="activity-note">Explore the tiny lanes of atmospheric drinking dens in Kabukicho.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Two</div>
+            <strong>Culture &amp; Temples</strong>
+          </div>
+          <div class="day-emoji">⛩️</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Senso-ji Temple, Asakusa</div>
+              <div class="activity-note">Arrive early to beat the crowds. Browse Nakamise shopping street.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Akihabara Electric Town</div>
+              <div class="activity-note">Anime, retro games, maid cafés, and gadget heaven.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Ramen in Shibuya</div>
+              <div class="activity-note">Try a bowl at Ichiran for their iconic solo-booth experience.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Three</div>
+            <strong>Modern Tokyo</strong>
+          </div>
+          <div class="day-emoji">🌃</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">TeamLab Planets</div>
+              <div class="activity-note">Immersive digital art that genuinely defies description.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Harajuku &amp; Omotesando</div>
+              <div class="activity-note">Fashion, street food crêpes, and architecture-forward boutiques.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Tokyo Skytree at sunset</div>
+              <div class="activity-note">634 m views across the city as dusk turns neon.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Four</div>
+            <strong>Day Trip &amp; Farewell</strong>
+          </div>
+          <div class="day-emoji">🗻</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Hakone day trip</div>
+              <div class="activity-note">Mount Fuji views, open-air museum and onsen hot springs.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Farewell omakase dinner</div>
+              <div class="activity-note">Splurge on a counter-seat sushi experience in Ginza.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <div class="highlights-title">Must-knows for Tokyo</div>
+      <div class="highlight-chips">
+        <span class="chip"><span class="chip-icon">🚇</span>Get a Suica card for transit</span>
+        <span class="chip"><span class="chip-icon">💴</span>Carry cash — many places are card-free</span>
+        <span class="chip"><span class="chip-icon">🕐</span>Restaurants open late — dinner after 7 pm is normal</span>
+        <span class="chip"><span class="chip-icon">👟</span>Wear slip-on shoes for temple visits</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== PARIS ===== -->
+  <section class="city-section" id="paris">
+    <div class="city-header">
+      <div>
+        <div class="city-number">City 02</div>
+        <h2 class="city-name">Paris</h2>
+        <p class="city-tagline">"La ville lumière — forever unmatched."</p>
+      </div>
+      <div class="city-meta">
+        <div class="meta-badge">🇫🇷 France</div>
+        <div class="meta-info">Best time: Apr – Jun &amp; Sep – Oct<br>Duration: 4 days</div>
+      </div>
+    </div>
+
+    <div class="itinerary">
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day One</div>
+            <strong>Iconic Landmarks</strong>
+          </div>
+          <div class="day-emoji">🗼</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Eiffel Tower</div>
+              <div class="activity-note">Book tickets in advance. Visit the summit for city panoramas.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Champs-Élysées &amp; Arc de Triomphe</div>
+              <div class="activity-note">Walk the grand boulevard, climb the Arc for rooftop views.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Seine river cruise</div>
+              <div class="activity-note">Bateaux Mouches evening cruise — bridges lit up beautifully.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Two</div>
+            <strong>Art &amp; Museums</strong>
+          </div>
+          <div class="day-emoji">🎨</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">The Louvre</div>
+              <div class="activity-note">Dedicate at least 3 hours — the Mona Lisa, Venus de Milo, Winged Victory.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Musée d'Orsay</div>
+              <div class="activity-note">Impressionist masterpieces in a breathtaking former railway station.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Le Marais for dinner</div>
+              <div class="activity-note">Bistro dinner in the Jewish quarter — falafel and French wine.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Three</div>
+            <strong>Montmartre &amp; Food</strong>
+          </div>
+          <div class="day-emoji">🥐</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Sacré-Cœur &amp; Montmartre</div>
+              <div class="activity-note">Wander the artists' quarter, sketch at Place du Tertre.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Marché des Enfants Rouges</div>
+              <div class="activity-note">Paris's oldest covered market — taste cheese, charcuterie, crêpes.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Moulin Rouge show</div>
+              <div class="activity-note">A quintessentially Parisian spectacle — book well ahead.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Four</div>
+            <strong>Versailles &amp; Departure</strong>
+          </div>
+          <div class="day-emoji">👑</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Palace of Versailles</div>
+              <div class="activity-note">RER C train, 35 min. Hall of Mirrors and Marie Antoinette's estate.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Last café au lait in Saint-Germain</div>
+              <div class="activity-note">Sit at a pavement café, watch the world go by one final time.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <div class="highlights-title">Must-knows for Paris</div>
+      <div class="highlight-chips">
+        <span class="chip"><span class="chip-icon">🗺️</span>Paris Visite card covers unlimited metro</span>
+        <span class="chip"><span class="chip-icon">🥖</span>Boulangeries open at 7 am — breakfast sorted</span>
+        <span class="chip"><span class="chip-icon">📅</span>Most museums closed on Mondays</span>
+        <span class="chip"><span class="chip-icon">🚶</span>Paris is wonderfully walkable — embrace it</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== MARRAKECH ===== -->
+  <section class="city-section" id="marrakech">
+    <div class="city-header">
+      <div>
+        <div class="city-number">City 03</div>
+        <h2 class="city-name">Marrakech</h2>
+        <p class="city-tagline">"Lose yourself to find yourself."</p>
+      </div>
+      <div class="city-meta">
+        <div class="meta-badge">🇲🇦 Morocco</div>
+        <div class="meta-info">Best time: Mar – May &amp; Sep – Nov<br>Duration: 3 days</div>
+      </div>
+    </div>
+
+    <div class="itinerary">
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day One</div>
+            <strong>The Medina</strong>
+          </div>
+          <div class="day-emoji">🕌</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Jemaa el-Fna Square</div>
+              <div class="activity-note">The pulsing heart of the city — snake charmers, storytellers, juice stalls.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Souks of the Medina</div>
+              <div class="activity-note">Get blissfully lost in the labyrinthine spice, leather, and lantern markets.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Rooftop tagine dinner</div>
+              <div class="activity-note">Eat lamb and preserved lemon tagine with views over the medina.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Two</div>
+            <strong>Palaces &amp; Gardens</strong>
+          </div>
+          <div class="day-emoji">🌿</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Bahia Palace</div>
+              <div class="activity-note">19th-century riad palace with intricate zellige tilework and cedarwood ceilings.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Majorelle Garden &amp; YSL Museum</div>
+              <div class="activity-note">Cobalt-blue villa, cactus garden, and Yves Saint Laurent's Moroccan legacy.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Traditional hammam</div>
+              <div class="activity-note">A full body scrub and steam at a local hammam — utterly restorative.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Three</div>
+            <strong>Atlas Mountains</strong>
+          </div>
+          <div class="day-emoji">🏔️</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Day trip to Atlas Mountains</div>
+              <div class="activity-note">Visit Berber villages and valleys just 45 minutes from the city.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Farewell mint tea ceremony</div>
+              <div class="activity-note">Watch the sunset over the medina from a riad terrace with sweet Moroccan tea.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <div class="highlights-title">Must-knows for Marrakech</div>
+      <div class="highlight-chips">
+        <span class="chip"><span class="chip-icon">🤝</span>Bargaining in souks is expected and fun</span>
+        <span class="chip"><span class="chip-icon">👗</span>Dress modestly when visiting mosques</span>
+        <span class="chip"><span class="chip-icon">💰</span>Always agree on taxi prices before you get in</span>
+        <span class="chip"><span class="chip-icon">🌡️</span>Summer is intense — visit spring or autumn</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SANTORINI ===== -->
+  <section class="city-section" id="santorini">
+    <div class="city-header">
+      <div>
+        <div class="city-number">City 04</div>
+        <h2 class="city-name">Santorini</h2>
+        <p class="city-tagline">"Sunsets that will rearrange your priorities."</p>
+      </div>
+      <div class="city-meta">
+        <div class="meta-badge">🇬🇷 Greece</div>
+        <div class="meta-info">Best time: Apr – Jun &amp; Sep – Oct<br>Duration: 3 days</div>
+      </div>
+    </div>
+
+    <div class="itinerary">
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day One</div>
+            <strong>Oia &amp; Caldera</strong>
+          </div>
+          <div class="day-emoji">🌅</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Arrive &amp; explore Fira</div>
+              <div class="activity-note">Check in, walk the caldera path, take in the vast blue panorama.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Village of Oia</div>
+              <div class="activity-note">Iconic white-and-blue architecture, boutique shopping, cave churches.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Oia sunset — the famous one</div>
+              <div class="activity-note">Claim your spot early at the castle ruins. Worth every tourist in attendance.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Two</div>
+            <strong>Beaches &amp; Sailing</strong>
+          </div>
+          <div class="day-emoji">⛵</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Red Beach &amp; Black Beach</div>
+              <div class="activity-note">Dramatic volcanic beaches unique to the island — bring water shoes.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Catamaran sunset cruise</div>
+              <div class="activity-note">Sail around the caldera, swim in hot springs, watch the sun melt into the Aegean.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Seafood in Ammoudi Bay</div>
+              <div class="activity-note">Grilled octopus and fresh catch at a harbour taverna below Oia.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Three</div>
+            <strong>Wine &amp; Ancient Ruins</strong>
+          </div>
+          <div class="day-emoji">🍷</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Akrotiri Archaeological Site</div>
+              <div class="activity-note">A Bronze Age city preserved under volcanic ash — the "Minoan Pompeii".</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Assyrtiko wine tasting</div>
+              <div class="activity-note">Visit a cave winery — volcanic soil creates Greece's finest white wines.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Slow dinner in Pyrgos</div>
+              <div class="activity-note">The hilltop village that tourists overlook — authentic, quiet, beautiful.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <div class="highlights-title">Must-knows for Santorini</div>
+      <div class="highlight-chips">
+        <span class="chip"><span class="chip-icon">🚗</span>Rent an ATV — it's the best way to explore</span>
+        <span class="chip"><span class="chip-icon">📅</span>Book ahead; it fills up fast in July &amp; August</span>
+        <span class="chip"><span class="chip-icon">🌬️</span>The Meltemi wind keeps things bearable in summer</span>
+        <span class="chip"><span class="chip-icon">🥾</span>Walk the Fira-to-Oia trail (10 km, 3–4 hours)</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== KYOTO ===== -->
+  <section class="city-section" id="kyoto">
+    <div class="city-header">
+      <div>
+        <div class="city-number">City 05</div>
+        <h2 class="city-name">Kyoto</h2>
+        <p class="city-tagline">"Japan preserved — in amber and bamboo."</p>
+      </div>
+      <div class="city-meta">
+        <div class="meta-badge">🇯🇵 Japan</div>
+        <div class="meta-info">Best time: Mar – Apr &amp; Nov<br>Duration: 3 days</div>
+      </div>
+    </div>
+
+    <div class="itinerary">
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day One</div>
+            <strong>Temples &amp; Geisha</strong>
+          </div>
+          <div class="day-emoji">⛩️</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Fushimi Inari Taisha</div>
+              <div class="activity-note">10,000 vermillion torii gates winding up the sacred mountain. Go at dawn.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Gion District</div>
+              <div class="activity-note">Hanamikoji street — traditional machiya townhouses and geisha culture.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Kaiseki dinner</div>
+              <div class="activity-note">Multi-course Japanese haute cuisine — seasonal, precise, unforgettable.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Two</div>
+            <strong>Bamboo &amp; Zen</strong>
+          </div>
+          <div class="day-emoji">🎋</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Arashiyama Bamboo Grove</div>
+              <div class="activity-note">Walk through towering bamboo at dawn — ethereal and hushed.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Tenryu-ji Zen Garden</div>
+              <div class="activity-note">A UNESCO World Heritage garden with mountain-borrowed views.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Sagano Scenic Railway</div>
+              <div class="activity-note">Vintage open-air train through Hozu River gorge — gorgeous in any season.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header">
+          <div>
+            <div class="day-label">Day Three</div>
+            <strong>Nishiki &amp; Nijo</strong>
+          </div>
+          <div class="day-emoji">🏯</div>
+        </div>
+        <div class="day-body">
+          <div class="activity">
+            <div class="activity-time">AM</div>
+            <div class="activity-content">
+              <div class="activity-name">Nishiki Market</div>
+              <div class="activity-note">Kyoto's "kitchen" — try pickled plum, matcha mochi, and fresh tofu.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">PM</div>
+            <div class="activity-content">
+              <div class="activity-name">Nijo Castle</div>
+              <div class="activity-note">Shogun palace with "nightingale floors" that chirp under foot to detect intruders.</div>
+            </div>
+          </div>
+          <hr class="activity-divider">
+          <div class="activity">
+            <div class="activity-time">EVE</div>
+            <div class="activity-content">
+              <div class="activity-name">Matcha ceremony &amp; farewell</div>
+              <div class="activity-note">Participate in a tea ceremony before departing — mindful, meditative, perfect.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <div class="highlights-title">Must-knows for Kyoto</div>
+      <div class="highlight-chips">
+        <span class="chip"><span class="chip-icon">🚌</span>City buses cover everything — get a day pass</span>
+        <span class="chip"><span class="chip-icon">🌸</span>Cherry blossom season (late March) is pure magic</span>
+        <span class="chip"><span class="chip-icon">🤫</span>Be quiet in temples — it's a living practice, not a museum</span>
+        <span class="chip"><span class="chip-icon">🧳</span>Base yourself in Higashiyama for the best location</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Wan<span>der</span></div>
+    <div class="footer-text">"Not all those who wander are lost."</div>
+    <div style="font-size:0.78rem;">© 2026 Wander Itineraries</div>
+  </footer>
+
+</body>
+</html>
